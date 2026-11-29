@@ -13,6 +13,9 @@ $(call inherit-product, device/xiaomi/fleur/device.mk)
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
+# microG + UnifiedPush layer (replaces GApps; WITH_GAPPS := false in device.mk)
+$(call inherit-product, vendor/fleur/microg/config/common.mk)
+
 PRODUCT_NAME := infinity_fleur
 PRODUCT_DEVICE := fleur
 PRODUCT_MANUFACTURER := Xiaomi

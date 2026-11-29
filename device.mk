@@ -6,7 +6,7 @@
 DEVICE_PATH := device/xiaomi/fleur
 INFINITY_MAINTAINER := "StasGr12"
 TARGET_HAS_UDFPS := false
-WITH_GAPPS := true
+WITH_GAPPS := false
 
 # Enable MTK Power and Performance hint hooks
 TARGET_TAP_HINT_ENABLED := true
